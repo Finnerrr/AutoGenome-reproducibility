@@ -1,5 +1,5 @@
 {
-  "source": "/data2/fanlx/AutoGenomics/datasets/raw/NTB/H3K36me3",
+  "source": "https://huggingface.co/datasets/InstaDeepAI/nucleotide_transformer_downstream_tasks/tree/main/H3K36me3",
   "seed": 42,
   "validation_ratio": 0.1,
   "splits": {

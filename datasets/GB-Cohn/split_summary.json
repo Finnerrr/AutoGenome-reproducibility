@@ -1,6 +1,6 @@
 {
   "task": "human_enhancers_cohn",
-  "source": "/data2/fanlx/AutoGenomics/datasets/raw/genomic_benchmarks/human_enhancers_cohn",
+  "source": "https://zenodo.org/records/15324459",
   "seed": 42,
   "validation_ratio": 0.1,
   "label_names": [

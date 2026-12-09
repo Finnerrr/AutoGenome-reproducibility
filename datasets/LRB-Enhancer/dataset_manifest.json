@@ -1,0 +1,5 @@
+{
+  "train_file": "parquet/train.parquet",
+  "validation_file": "parquet/validation.parquet",
+  "test_file": "parquet/test.parquet"
+}

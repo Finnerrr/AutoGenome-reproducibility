@@ -1,0 +1,59 @@
+{
+  "task": "human_enhancers_cohn",
+  "source": "/data2/fanlx/AutoGenomics/datasets/raw/genomic_benchmarks/human_enhancers_cohn",
+  "seed": 42,
+  "validation_ratio": 0.1,
+  "label_names": [
+    "negative",
+    "positive"
+  ],
+  "raw_splits": {
+    "train": {
+      "rows": 20843,
+      "classes": {
+        "negative": 10422,
+        "positive": 10421
+      },
+      "sequence_length": {
+        "min": 500,
+        "max": 500,
+        "mean": 500.0
+      }
+    },
+    "test": {
+      "rows": 6948,
+      "classes": {
+        "negative": 3474,
+        "positive": 3474
+      },
+      "sequence_length": {
+        "min": 500,
+        "max": 500,
+        "mean": 500.0
+      }
+    }
+  },
+  "prepared_splits": {
+    "train": {
+      "rows": 18758,
+      "labels": {
+        "negative": 9379,
+        "positive": 9379
+      }
+    },
+    "validation": {
+      "rows": 2085,
+      "labels": {
+        "negative": 1043,
+        "positive": 1042
+      }
+    },
+    "test": {
+      "rows": 6948,
+      "labels": {
+        "negative": 3474,
+        "positive": 3474
+      }
+    }
+  }
+}

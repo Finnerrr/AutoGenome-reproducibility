@@ -1,0 +1,28 @@
+{
+  "source": "/data2/fanlx/AutoGenomics/datasets/raw/NTB/H3K36me3",
+  "seed": 42,
+  "validation_ratio": 0.1,
+  "splits": {
+    "train": {
+      "rows": 28252,
+      "labels": {
+        "0": 12950,
+        "1": 15302
+      }
+    },
+    "validation": {
+      "rows": 3140,
+      "labels": {
+        "0": 1439,
+        "1": 1701
+      }
+    },
+    "test": {
+      "rows": 3488,
+      "labels": {
+        "1": 1889,
+        "0": 1599
+      }
+    }
+  }
+}

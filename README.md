@@ -12,7 +12,7 @@
 
 ### GB-Cohn
 
-保留上游的 6,948 条官方测试样本。对原训练集的 20,843 条序列按二分类标签分层，使用随机种子 `42` 留出约 10% 作为验证集，其余用于训练。划分记录位于 `datasets/ready/GB/human_enhancers_cohn/split_summary.json`。
+保留上游的 6,948 条官方测试样本。对原训练集的 20,843 条序列按二分类标签分层，使用随机种子 `42` 留出约 10% 作为验证集，其余用于训练。划分记录位于 `datasets/ready/GB/human_enhancers_cohn/split_summary.json`。 [GB-Cohn 划分摘要](datasets/GB-Cohn/split_summary.json)
 
 ### LRB-Enhancer
 
@@ -29,11 +29,11 @@
 | 测试 | `chr8`、`chr9` | 192,201 | 30,000 | 14,475 | 15,525 |
 | 合计 | | 2,006,704 | 60,000 | 28,715 | 31,285 |
 
-实验使用 `datasets/ready/LRB/regulatory_element_enhancer_8k/` 中的固定划分。`parquet/` 内含 `train.parquet`、`validation.parquet`、`test.parquet` 和抽样说明 `README.md`。`hf_dataset/` 是同一划分的 Hugging Face Datasets 格式。各模型使用同一份原始序列及标签，再按各自的输入接口处理序列。
+实验使用 `datasets/ready/LRB/regulatory_element_enhancer_8k/` 中的固定划分。`parquet/` 内含 `train.parquet`、`validation.parquet`、`test.parquet` 和抽样说明 `README.md`。`hf_dataset/` 是同一划分的 Hugging Face Datasets 格式。各模型使用同一份原始序列及标签，再按各自的输入接口处理序列。 [LRB-Enhancer 划分索引](datasets/LRB-Enhancer/dataset_manifest.json)
 
 ### NTB-H3K36me3
 
-采用 `nucleotide_transformer_downstream_tasks` 原始版的 H3K36me3 子集。保留 3,488 条官方测试样本，对原训练集的 31,392 条序列按二分类标签分层，使用随机种子 `42` 留出约 10% 作为验证集，其余用于训练。划分记录位于 `datasets/ready/NTB/H3K36me3/split_summary.json`。
+采用 `nucleotide_transformer_downstream_tasks` 原始版的 H3K36me3 子集。保留 3,488 条官方测试样本，对原训练集的 31,392 条序列按二分类标签分层，使用随机种子 `42` 留出约 10% 作为验证集，其余用于训练。划分记录位于 `datasets/ready/NTB/H3K36me3/split_summary.json`。 [NTB-H3K36me3 划分摘要](datasets/NTB-H3K36me3/split_summary.json)
 
 ## 预训练模型与权重
 
